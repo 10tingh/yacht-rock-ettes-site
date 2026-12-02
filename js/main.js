@@ -195,7 +195,7 @@
   getJSON('data/testimonials.json').then(({ testimonials }) => {
     const proof = $('#proof');
     const quotes = (Array.isArray(testimonials) ? testimonials : []).filter((t) => t && String(t.quote || '').trim());
-    if (!proof || !quotes.length) return;
+    if (!proof || !quotes.length) { $('#quotes').innerHTML = ''; return; }   // also drops the quotes baked into the HTML by tools/prerender.py
     // "Name, Event type, Location (Source)": every part but the quote is optional
     const caption = (t) => {
       const who = [t.name, t.eventType, t.location].map((x) => String(x || '').trim()).filter(Boolean).join(', ');

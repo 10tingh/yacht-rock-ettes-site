@@ -221,7 +221,6 @@
           if (chip) {
             const c = chipParts(shows[0]);
             document.getElementById('nextShowText').innerHTML = c.html;
-            chip.setAttribute('aria-label', c.label);
             chip.hidden = false;
           }
           const ld = schemaFor(shows);

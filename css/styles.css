@@ -467,6 +467,12 @@ button.show__link { background: none; border-width: 0 0 1px; cursor: pointer; }
 .follow__link { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 22px 0 18px; border: 1px solid var(--line-strong); border-radius: var(--pill); color: var(--text); text-decoration: none; font-family: var(--font-display); font-weight: 600; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; transition: border-color .3s var(--ease), color .3s var(--ease); }
 .follow__link:hover, .follow__link:focus-visible { border-color: var(--gold); color: var(--gold-hi); }
 .follow__icon { width: 24px; height: 24px; flex: none; color: var(--gold); }
+/* Phones: the three links always share ONE row. Each becomes a compact tile (icon over label) that shrinks with the screen, down to 280px. */
+@media (max-width: 559px) {
+  .follow__grid { flex-wrap: nowrap; gap: 8px; }
+  .follow__grid li { flex: 1 1 0; min-width: 0; }
+  .follow__link { flex-direction: column; justify-content: center; gap: 8px; min-height: 76px; padding: 12px 4px; text-align: center; font-size: clamp(.58rem, 2.9vw, .72rem); letter-spacing: .08em; }
+}
 
 /* Follow strip background: a blue duotone of a stage shot, faded into the page at both edges */
 .follow--photo { position: relative; isolation: isolate; border-block: 0; }

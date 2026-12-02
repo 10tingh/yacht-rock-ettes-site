@@ -6,6 +6,7 @@
 <title>Yacht Rock-ettes | Chicago's Yacht Rock Cover Band</title>
 <meta name="description" content="The Midwest's premier yacht rock cover band. Book the Yacht Rock-ettes for corporate events, private parties, festivals, and theatres in Chicago and beyond.">
 <meta name="theme-color" content="#070B14">
+<link rel="canonical" href="https://yachtrock-ettes.com/">
 <!-- Concept preview: keep it out of search results until launch (remove this line at go-live) -->
 <script>
 /* The logo intro plays on every load; skipped only for reduced motion. */
@@ -37,6 +38,7 @@ try { if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.docu
 {
   "@context": "https://schema.org",
   "@type": "MusicGroup",
+  "@id": "https://yachtrock-ettes.com/#band",
   "name": "Yacht Rock-ettes",
   "genre": "Yacht Rock",
   "url": "https://yachtrock-ettes.com/",
@@ -49,13 +51,40 @@ try { if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.docu
     "name": "Chicago",
     "address": { "@type": "PostalAddress", "addressLocality": "Chicago" }
   },
-  "areaServed": ["Chicago", "Midwest"],
+  "areaServed": [
+    { "@type": "City", "name": "Chicago" },
+    { "@type": "State", "name": "Illinois" },
+    { "@type": "AdministrativeArea", "name": "Midwest" }
+  ],
+  "contactPoint": { "@type": "ContactPoint", "contactType": "booking", "email": "yachtrockettes@gmail.com", "url": "https://yachtrock-ettes.com/#book" },
   "sameAs": [
     "https://www.facebook.com/yachtrock.etteschicago",
     "https://www.instagram.com/yachtrock.ettes/",
     "https://www.youtube.com/@TheYachtRock-ettes"
   ]
 }
+</script>
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org", "@type": "VideoObject",
+    "name": "Yacht Rock-ettes live supercut",
+    "description": "Live concert footage of the Yacht Rock-ettes performing a medley of yacht rock favorites on a blue-lit stage, with lead and harmony vocals over drums, bass, guitar, keys and saxophone.",
+    "thumbnailUrl": "https://yachtrock-ettes.com/assets/video/supercut-poster.jpg",
+    "contentUrl": "https://yachtrock-ettes.com/assets/video/supercut-720p.mp4",
+    "uploadDate": "2026-11-20", "duration": "PT2M47S",
+    "publisher": { "@id": "https://yachtrock-ettes.com/#band" }
+  },
+  {
+    "@context": "https://schema.org", "@type": "VideoObject",
+    "name": "Yacht Rock-ettes acoustic set",
+    "description": "The acoustic set: a guitarist and two vocalists seated on stools in captain hats, singing yacht rock favorites in close harmony.",
+    "thumbnailUrl": "https://yachtrock-ettes.com/assets/video/acoustic-poster.jpg",
+    "contentUrl": "https://yachtrock-ettes.com/assets/video/acoustic-720p.mp4",
+    "uploadDate": "2026-12-01", "duration": "PT2M7S",
+    "publisher": { "@id": "https://yachtrock-ettes.com/#band" }
+  }
+]
 </script>
 </head>
 <body class="at-hero">
@@ -166,7 +195,7 @@ try { if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.docu
         <span class="hero__tagline">Chicago&rsquo;s Yacht Rock Cover Band</span>
       </h1>
       <a class="nextshow" id="nextShow" href="#shows" hidden>
-        <span class="nextshow__label" aria-hidden="true">Next show</span>
+        <span class="nextshow__label">Next show</span>
         <span class="nextshow__text" id="nextShowText"></span>
         <span class="nextshow__arrow" aria-hidden="true">&rarr;</span>
       </a>
@@ -262,7 +291,83 @@ try { if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.docu
     </div>
   </div>
   <div class="shelf" id="songShelf" role="region" aria-label="Song list" tabindex="0">
-    <ul class="shelf__track" id="songTrack"></ul>
+    <ul class="shelf__track" id="songTrack"><!--prerender:songs--><li class="sleeve art-0"><a class="sleeve__link" href="https://open.spotify.com/track/41sGGCCoHI2GLV9qadX80A" data-track="41sGGCCoHI2GLV9qadX80A" target="_blank" rel="noopener noreferrer">
+      <div class="sleeve__disc" aria-hidden="true"></div>
+      <div class="sleeve__cover"><div class="sleeve__art" aria-hidden="true"><svg class="sleeve__go" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z"/></svg></div>
+      <div class="sleeve__text"><span class="sleeve__title">Baby Come Back</span><span class="sleeve__artist">Player</span></div></div>
+      <span class="sr-only">, play it on this page. Opens the song on Spotify in a new tab if the player is unavailable.</span></a></li><li class="sleeve art-3"><a class="sleeve__link" href="https://open.spotify.com/track/5gOd6zDC8vhlYjqbQdJVWP" data-track="5gOd6zDC8vhlYjqbQdJVWP" target="_blank" rel="noopener noreferrer">
+      <div class="sleeve__disc" aria-hidden="true"></div>
+      <div class="sleeve__cover"><div class="sleeve__art" aria-hidden="true"><svg class="sleeve__go" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z"/></svg></div>
+      <div class="sleeve__text"><span class="sleeve__title">Baker Street</span><span class="sleeve__artist">Gerry Rafferty</span></div></div>
+      <span class="sr-only">, play it on this page. Opens the song on Spotify in a new tab if the player is unavailable.</span></a></li><li class="sleeve art-9"><a class="sleeve__link" href="https://open.spotify.com/track/6JHXiRD1QjMK1N6AQEnL04" data-track="6JHXiRD1QjMK1N6AQEnL04" target="_blank" rel="noopener noreferrer">
+      <div class="sleeve__disc" aria-hidden="true"></div>
+      <div class="sleeve__cover"><div class="sleeve__art" aria-hidden="true"><svg class="sleeve__go" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z"/></svg></div>
+      <div class="sleeve__text"><span class="sleeve__title">The Biggest Part of Me</span><span class="sleeve__artist">Ambrosia</span></div></div>
+      <span class="sr-only">, play it on this page. Opens the song on Spotify in a new tab if the player is unavailable.</span></a></li><li class="sleeve art-5"><a class="sleeve__link" href="https://open.spotify.com/track/2BY7ALEWdloFHgQZG6VMLA" data-track="2BY7ALEWdloFHgQZG6VMLA" target="_blank" rel="noopener noreferrer">
+      <div class="sleeve__disc" aria-hidden="true"></div>
+      <div class="sleeve__cover"><div class="sleeve__art" aria-hidden="true"><svg class="sleeve__go" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z"/></svg></div>
+      <div class="sleeve__text"><span class="sleeve__title">Brandy (You&#39;re a Fine Girl)</span><span class="sleeve__artist">Looking Glass</span></div></div>
+      <span class="sr-only">, play it on this page. Opens the song on Spotify in a new tab if the player is unavailable.</span></a></li><li class="sleeve art-6"><a class="sleeve__link" href="https://open.spotify.com/track/2hE5Lm5XOHR4t3xlhIFauP" data-track="2hE5Lm5XOHR4t3xlhIFauP" target="_blank" rel="noopener noreferrer">
+      <div class="sleeve__disc" aria-hidden="true"></div>
+      <div class="sleeve__cover"><div class="sleeve__art" aria-hidden="true"><svg class="sleeve__go" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z"/></svg></div>
+      <div class="sleeve__text"><span class="sleeve__title">Fooled Around and Fell in Love</span><span class="sleeve__artist">Elvin Bishop</span></div></div>
+      <span class="sr-only">, play it on this page. Opens the song on Spotify in a new tab if the player is unavailable.</span></a></li><li class="sleeve art-15"><a class="sleeve__link" href="https://open.spotify.com/track/15rjQH7nTcTomKwfVMd4xl" data-track="15rjQH7nTcTomKwfVMd4xl" target="_blank" rel="noopener noreferrer">
+      <div class="sleeve__disc" aria-hidden="true"></div>
+      <div class="sleeve__cover"><div class="sleeve__art" aria-hidden="true"><svg class="sleeve__go" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z"/></svg></div>
+      <div class="sleeve__text"><span class="sleeve__title">Go Your Own Way</span><span class="sleeve__artist">Fleetwood Mac</span></div></div>
+      <span class="sr-only">, play it on this page. Opens the song on Spotify in a new tab if the player is unavailable.</span></a></li><li class="sleeve art-12"><a class="sleeve__link" href="https://open.spotify.com/track/3CSLUIrI2KPMulHR5bh17O" data-track="3CSLUIrI2KPMulHR5bh17O" target="_blank" rel="noopener noreferrer">
+      <div class="sleeve__disc" aria-hidden="true"></div>
+      <div class="sleeve__cover"><div class="sleeve__art" aria-hidden="true"><svg class="sleeve__go" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z"/></svg></div>
+      <div class="sleeve__text"><span class="sleeve__title">Harden My Heart</span><span class="sleeve__artist">Quarterflash</span></div></div>
+      <span class="sr-only">, play it on this page. Opens the song on Spotify in a new tab if the player is unavailable.</span></a></li><li class="sleeve art-10"><a class="sleeve__link" href="https://open.spotify.com/track/4aVuWgvD0X63hcOCnZtNFA" data-track="4aVuWgvD0X63hcOCnZtNFA" target="_blank" rel="noopener noreferrer">
+      <div class="sleeve__disc" aria-hidden="true"></div>
+      <div class="sleeve__cover"><div class="sleeve__art" aria-hidden="true"><svg class="sleeve__go" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z"/></svg></div>
+      <div class="sleeve__text"><span class="sleeve__title">Hold the Line</span><span class="sleeve__artist">Toto</span></div></div>
+      <span class="sr-only">, play it on this page. Opens the song on Spotify in a new tab if the player is unavailable.</span></a></li><li class="sleeve art-8"><a class="sleeve__link" href="https://open.spotify.com/track/1ot6jEe4w4hYnsOPjd3xKQ" data-track="1ot6jEe4w4hYnsOPjd3xKQ" target="_blank" rel="noopener noreferrer">
+      <div class="sleeve__disc" aria-hidden="true"></div>
+      <div class="sleeve__cover"><div class="sleeve__art" aria-hidden="true"><svg class="sleeve__go" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z"/></svg></div>
+      <div class="sleeve__text"><span class="sleeve__title">I&#39;m So Excited</span><span class="sleeve__artist">The Pointer Sisters</span></div></div>
+      <span class="sr-only">, play it on this page. Opens the song on Spotify in a new tab if the player is unavailable.</span></a></li><li class="sleeve art-11"><a class="sleeve__link" href="https://open.spotify.com/track/7Ar4G7Ci11gpt6sfH9Cgz5" data-track="7Ar4G7Ci11gpt6sfH9Cgz5" target="_blank" rel="noopener noreferrer">
+      <div class="sleeve__disc" aria-hidden="true"></div>
+      <div class="sleeve__cover"><div class="sleeve__art" aria-hidden="true"><svg class="sleeve__go" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z"/></svg></div>
+      <div class="sleeve__text"><span class="sleeve__title">Listen to the Music</span><span class="sleeve__artist">The Doobie Brothers</span></div></div>
+      <span class="sr-only">, play it on this page. Opens the song on Spotify in a new tab if the player is unavailable.</span></a></li><li class="sleeve art-2"><a class="sleeve__link" href="https://open.spotify.com/track/4pCNJwixy2ImFncaPY2yE2" data-track="4pCNJwixy2ImFncaPY2yE2" target="_blank" rel="noopener noreferrer">
+      <div class="sleeve__disc" aria-hidden="true"></div>
+      <div class="sleeve__cover"><div class="sleeve__art" aria-hidden="true"><svg class="sleeve__go" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z"/></svg></div>
+      <div class="sleeve__text"><span class="sleeve__title">Love Will Keep Us Together</span><span class="sleeve__artist">Captain &amp; Tennille</span></div></div>
+      <span class="sr-only">, play it on this page. Opens the song on Spotify in a new tab if the player is unavailable.</span></a></li><li class="sleeve art-17"><a class="sleeve__link" href="https://open.spotify.com/track/1x1XQqhBViz4opcpwc7FVs" data-track="1x1XQqhBViz4opcpwc7FVs" target="_blank" rel="noopener noreferrer">
+      <div class="sleeve__disc" aria-hidden="true"></div>
+      <div class="sleeve__cover"><div class="sleeve__art" aria-hidden="true"><svg class="sleeve__go" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z"/></svg></div>
+      <div class="sleeve__text"><span class="sleeve__title">Reelin&#39; in the Years</span><span class="sleeve__artist">Steely Dan</span></div></div>
+      <span class="sr-only">, play it on this page. Opens the song on Spotify in a new tab if the player is unavailable.</span></a></li><li class="sleeve art-1"><a class="sleeve__link" href="https://open.spotify.com/track/0qRR9d89hIS0MHRkQ0ejxX" data-track="0qRR9d89hIS0MHRkQ0ejxX" target="_blank" rel="noopener noreferrer">
+      <div class="sleeve__disc" aria-hidden="true"></div>
+      <div class="sleeve__cover"><div class="sleeve__art" aria-hidden="true"><svg class="sleeve__go" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z"/></svg></div>
+      <div class="sleeve__text"><span class="sleeve__title">Rich Girl</span><span class="sleeve__artist">Hall &amp; Oates</span></div></div>
+      <span class="sr-only">, play it on this page. Opens the song on Spotify in a new tab if the player is unavailable.</span></a></li><li class="sleeve art-14"><a class="sleeve__link" href="https://open.spotify.com/track/2ibiJCDgb0N53RXRtYsDtg" data-track="2ibiJCDgb0N53RXRtYsDtg" target="_blank" rel="noopener noreferrer">
+      <div class="sleeve__disc" aria-hidden="true"></div>
+      <div class="sleeve__cover"><div class="sleeve__art" aria-hidden="true"><svg class="sleeve__go" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z"/></svg></div>
+      <div class="sleeve__text"><span class="sleeve__title">Ride Like the Wind</span><span class="sleeve__artist">Christopher Cross</span></div></div>
+      <span class="sr-only">, play it on this page. Opens the song on Spotify in a new tab if the player is unavailable.</span></a></li><li class="sleeve art-16"><a class="sleeve__link" href="https://open.spotify.com/track/4SlCb8n5Jw52astU7GWPyV" data-track="4SlCb8n5Jw52astU7GWPyV" target="_blank" rel="noopener noreferrer">
+      <div class="sleeve__disc" aria-hidden="true"></div>
+      <div class="sleeve__cover"><div class="sleeve__art" aria-hidden="true"><svg class="sleeve__go" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z"/></svg></div>
+      <div class="sleeve__text"><span class="sleeve__title">Somebody&#39;s Baby</span><span class="sleeve__artist">Jackson Browne</span></div></div>
+      <span class="sr-only">, play it on this page. Opens the song on Spotify in a new tab if the player is unavailable.</span></a></li><li class="sleeve art-13"><a class="sleeve__link" href="https://open.spotify.com/track/7v5rsCN3LhX9XaIlWyTdx3" data-track="7v5rsCN3LhX9XaIlWyTdx3" target="_blank" rel="noopener noreferrer">
+      <div class="sleeve__disc" aria-hidden="true"></div>
+      <div class="sleeve__cover"><div class="sleeve__art" aria-hidden="true"><svg class="sleeve__go" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z"/></svg></div>
+      <div class="sleeve__text"><span class="sleeve__title">Steal Away</span><span class="sleeve__artist">Robbie Dupree</span></div></div>
+      <span class="sr-only">, play it on this page. Opens the song on Spotify in a new tab if the player is unavailable.</span></a></li><li class="sleeve art-7"><a class="sleeve__link" href="https://open.spotify.com/track/2dtK02TSAuTvVYU2wGAVG0" data-track="2dtK02TSAuTvVYU2wGAVG0" target="_blank" rel="noopener noreferrer">
+      <div class="sleeve__disc" aria-hidden="true"></div>
+      <div class="sleeve__cover"><div class="sleeve__art" aria-hidden="true"><svg class="sleeve__go" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z"/></svg></div>
+      <div class="sleeve__text"><span class="sleeve__title">Still the One</span><span class="sleeve__artist">Orleans</span></div></div>
+      <span class="sr-only">, play it on this page. Opens the song on Spotify in a new tab if the player is unavailable.</span></a></li><li class="sleeve art-4"><a class="sleeve__link" href="https://open.spotify.com/track/2yBVeksU2EtrPJbTu4ZslK" data-track="2yBVeksU2EtrPJbTu4ZslK" target="_blank" rel="noopener noreferrer">
+      <div class="sleeve__disc" aria-hidden="true"></div>
+      <div class="sleeve__cover"><div class="sleeve__art" aria-hidden="true"><svg class="sleeve__go" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z"/></svg></div>
+      <div class="sleeve__text"><span class="sleeve__title">What a Fool Believes</span><span class="sleeve__artist">The Doobie Brothers</span></div></div>
+      <span class="sr-only">, play it on this page. Opens the song on Spotify in a new tab if the player is unavailable.</span></a></li><li class="sleeve art-18"><a class="sleeve__link" href="https://open.spotify.com/track/23DZLSxCK6kM8FF2RlzKDl" data-track="23DZLSxCK6kM8FF2RlzKDl" target="_blank" rel="noopener noreferrer">
+      <div class="sleeve__disc" aria-hidden="true"></div>
+      <div class="sleeve__cover"><div class="sleeve__art" aria-hidden="true"><svg class="sleeve__go" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z"/></svg></div>
+      <div class="sleeve__text"><span class="sleeve__title">You&#39;re No Good</span><span class="sleeve__artist">Linda Ronstadt</span></div></div>
+      <span class="sr-only">, play it on this page. Opens the song on Spotify in a new tab if the player is unavailable.</span></a></li><!--/prerender:songs--></ul>
   </div>
   <div class="songplayer" id="songPlayer" inert>
     <div class="container songplayer__inner">
@@ -306,7 +411,27 @@ try { if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.docu
     <div class="section__head section__head--center">
       <h2 id="events-title" class="display h2">Any occasion, any&nbsp;port.</h2>
     </div>
-    <div class="evgrid" id="eventList"></div>
+    <div class="evgrid" id="eventList"><!--prerender:events--><article class="evcard">
+      <figure class="evcard__photo"><picture><source type="image/webp" srcset="assets/img/event-point-640.webp 640w, assets/img/event-point-1280.webp 1280w" sizes="(min-width: 760px) 560px, 92vw"><img src="assets/img/event-point-640.jpg" srcset="assets/img/event-point-640.jpg 640w, assets/img/event-point-1280.jpg 1280w" sizes="(min-width: 760px) 560px, 92vw" alt="A vocalist in a red sequin dress pointing out toward the audience while a second vocalist sings behind her on a blue-lit stage" width="3" height="2" loading="lazy" decoding="async"></picture></figure>
+      <div class="evcard__body">
+        <h3><svg class="evcard__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16v11H4zM9 8V5h6v3M4 13h16"/></svg>Corporate events</h3>
+        <p>Galas, client appreciation, product launches and holiday parties. A polished live band that keeps the room moving and the schedule on time. Bring the full band for the main event, or an acoustic set for cocktail hour.</p><a class="evcard__cta" href="#book">Send an inquiry</a>
+      </div></article><article class="evcard">
+      <figure class="evcard__photo"><picture><source type="image/webp" srcset="assets/img/event-acoustic-640.webp 640w, assets/img/event-acoustic-1280.webp 1280w" sizes="(min-width: 760px) 560px, 92vw"><img src="assets/img/event-acoustic-640.jpg" srcset="assets/img/event-acoustic-640.jpg 640w, assets/img/event-acoustic-1280.jpg 1280w" sizes="(min-width: 760px) 560px, 92vw" alt="The acoustic trio seated on stage in captain hats: a vocalist at each side and a guitarist singing in the middle" width="3" height="2" loading="lazy" decoding="async"></picture></figure>
+      <div class="evcard__body">
+        <h3><svg class="evcard__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h10l-1 7a4 4 0 0 1-8 0zM12 14v7M8 21h8"/></svg>Private celebrations</h3>
+        <p>Milestone birthdays, anniversaries and weddings. The songs everyone grew up with, so the dance floor fills itself. Choose the full band for the party, or an acoustic set for a dinner or ceremony.</p><a class="evcard__cta" href="#book">Send an inquiry</a>
+      </div></article><article class="evcard">
+      <figure class="evcard__photo"><picture><source type="image/webp" srcset="assets/img/event-festival-640.webp 640w, assets/img/event-festival-1280.webp 1280w" sizes="(min-width: 760px) 560px, 92vw"><img src="assets/img/event-festival-640.jpg" srcset="assets/img/event-festival-640.jpg 640w, assets/img/event-festival-1280.jpg 1280w" sizes="(min-width: 760px) 560px, 92vw" alt="Two vocalists in sparkling dresses singing at their microphones on a blue-lit stage, with the bass player behind them" width="3" height="2" loading="lazy" decoding="async"></picture></figure>
+      <div class="evcard__body">
+        <h3><svg class="evcard__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17h18M6 17a6 6 0 0 1 12 0M12 5v3M4.5 9l2 2M19.5 9l-2 2"/></svg>Festivals &amp; park districts</h3>
+        <p>Daytime or headline slots, outdoor stages and summer series. Full production, with clear tech and logistics info for your producer.</p><a class="evcard__cta" href="#book">Send an inquiry</a>
+      </div></article><article class="evcard">
+      <figure class="evcard__photo"><picture><source type="image/webp" srcset="assets/img/event-keys-640.webp 640w, assets/img/event-keys-1280.webp 1280w" sizes="(min-width: 760px) 560px, 92vw"><img src="assets/img/event-keys-640.jpg" srcset="assets/img/event-keys-640.jpg 640w, assets/img/event-keys-1280.jpg 1280w" sizes="(min-width: 760px) 560px, 92vw" alt="A vocalist in a sparkling teal jacket and captain&#39;s hat singing at the microphone, with the keyboardist seated behind her" width="3" height="2" loading="lazy" decoding="async"></picture></figure>
+      <div class="evcard__body">
+        <h3><svg class="evcard__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18M5 4c0 6-1 12-2 16M19 4c0 6 1 12 2 16M12 4v16M9 20h6"/></svg>Theatres &amp; PACs</h3>
+        <p>A seated, concert-ready show built around vocals and musicianship. Acoustic sets also suit smaller rooms. Press kit, stage plot and video available on request.</p><a class="evcard__cta" href="#book">Send an inquiry</a>
+      </div></article><!--/prerender:events--></div>
   </div>
 </section>
 
@@ -315,7 +440,7 @@ try { if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.docu
   <div class="container">
     <div class="testi" id="testi" role="region" aria-roledescription="carousel" aria-label="What clients say">
       <span class="testi__mark" aria-hidden="true">&ldquo;</span>
-      <div class="testi__slides" id="quotes" aria-live="polite"></div>
+      <div class="testi__slides" id="quotes" aria-live="polite"><!--prerender:quotes--><figure class="tq" role="group" aria-roledescription="slide" aria-label="1 of 8"><blockquote><p>Thank you so much for coming out during our Lilac Time, everyone loved you!!!</p></blockquote><figcaption>Danielle S., Lombard Park District</figcaption></figure><figure class="tq" role="group" aria-roledescription="slide" aria-label="2 of 8"><blockquote><p>Oh what a night!! Thank you for a wonderful show!</p></blockquote><figcaption>Drift on Pine, Laporte, IN</figcaption></figure><figure class="tq" role="group" aria-roledescription="slide" aria-label="3 of 8"><blockquote><p>The Yacht Rock-ettes were amazing. They worked with me as far as getting on base in an efficient manner and they put on an amazing show.</p></blockquote><figcaption>Jennifer U., Naval Station Great Lakes</figcaption></figure><figure class="tq" role="group" aria-roledescription="slide" aria-label="4 of 8"><blockquote><p>We loved y’all at MVG! Can’t wait to catch another show! Come back to Cincy!!!!!</p></blockquote><figcaption>Amy R., Cincinnati, OH</figcaption></figure><figure class="tq" role="group" aria-roledescription="slide" aria-label="5 of 8"><blockquote><p>Enjoyed every song and a glorious atmosphere.</p></blockquote><figcaption>Dan D., Wilmette, IL</figcaption></figure><figure class="tq" role="group" aria-roledescription="slide" aria-label="6 of 8"><blockquote><p>You guys were great and so much fun. Thanks for coming to Cincy!!!</p></blockquote><figcaption>Kim F., Cincinnati, OH</figcaption></figure><figure class="tq" role="group" aria-roledescription="slide" aria-label="7 of 8"><blockquote><p>We loved the whole night, great band.</p></blockquote><figcaption>Diane B., Bloomingdale, IL</figcaption></figure><figure class="tq" role="group" aria-roledescription="slide" aria-label="8 of 8"><blockquote><p>It was a great night with great music and great friends!</p></blockquote><figcaption>Barb S., St. Charles, IL</figcaption></figure><!--/prerender:quotes--></div>
       <div class="testi__bar">
         <div class="testi__nav">
           <button class="shelf__btn" id="tPrev" type="button" aria-label="Previous quote"><svg class="shelf__icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"/></svg></button>
